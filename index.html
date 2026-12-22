@@ -372,3 +372,24 @@
   </script>
 </body>
 </html>
+    body {
+      background-color: #fffaf0;
+      color: #3b0a16;
+      padding-bottom: 105px;
+      position: relative;
+    }
+
+    /* Mobile-Friendly Fixed Watermark Background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('File_000000004020821194d3b9fa3c792fce.png') center/cover no-repeat;
+      opacity: 0.25;
+      z-index: -1;
+      pointer-events: none;
+    }
+    
